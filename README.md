@@ -4,7 +4,7 @@ This public repository distributes Steady Android release APKs. It does not cont
 
 Steady is a local-first reflection and self-regulation app. The Android app stores its data on the device and has no cloud backend in this build.
 
-- [Latest release](https://github.com/Business2256/steady-downloads/releases/latest)
+- [Steady 0.1.9 release](https://github.com/Business2256/steady-downloads/releases/tag/v0.1.9)
 - [Project page](https://business2256.github.io/steady/)
 - [Privacy overview](https://business2256.github.io/steady/privacy.html)
 
