@@ -1,11 +1,9 @@
 # Steady Android downloads
 
-This public repository distributes Steady Android release APKs. It does not contain the app source code.
+Public Android APK downloads for Steady. The application source remains in the separate `steady` repository.
 
-Steady is a local-first reflection and self-regulation app. This v0.1.11 test build includes an optional daily reminder; notification delivery must be checked on an Android device.
-
-- [Steady 0.1.11 reminder test build](https://github.com/Business2256/steady-downloads/releases/tag/v0.1.11)
+- [Steady Android 0.1.14 APK](https://github.com/Business2256/steady-downloads/raw/refs/heads/main/Steady-Android-v0.1.14.apk)
 - [Project page](https://business2256.github.io/steady/)
 - [Privacy overview](https://business2256.github.io/steady/privacy.html)
 
-APK files are client applications. Their compiled contents may be inspected or reverse-engineered; keeping the source repository private does not make code inside an APK secret.
+This build includes broader Egyptian Arabic and contemporary MSA coverage, right-to-left layout, localized dates, and Arabic reminder notifications. This direct APK keeps the existing v0.1.13 signing identity for upgrade compatibility; some third-party scanners may continue to warn about its debug certificate.
