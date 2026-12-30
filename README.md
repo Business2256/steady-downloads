@@ -1,2 +1,11 @@
-# steady-downloads
-Public Steady release downloads. Application source is maintained separately.
+# Steady Android downloads
+
+This public repository distributes Steady Android release APKs. It does not contain the app source code.
+
+Steady is a local-first reflection and self-regulation app. The Android app stores its data on the device and has no cloud backend in this build.
+
+- [Latest release](https://github.com/Business2256/steady-downloads/releases/latest)
+- [Project page](https://business2256.github.io/steady/)
+- [Privacy overview](https://business2256.github.io/steady/privacy.html)
+
+APK files are client applications. Their compiled contents may be inspected or reverse-engineered; keeping the source repository private does not make code inside an APK secret.
